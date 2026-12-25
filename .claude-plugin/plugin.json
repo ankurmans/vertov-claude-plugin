@@ -1,8 +1,8 @@
 {
   "name": "vertov",
   "displayName": "Vertov",
-  "version": "1.2.1",
-  "description": "Read, search and edit screen recordings, turn them into bug reports, SOPs, meeting notes and step-by-step guides, translate captions, see who watched, and record tutorials of your web app.",
+  "version": "1.2.2",
+  "description": "Read screen recordings as transcripts and step-by-step briefs, search what was said in them, write bug reports, SOPs and meeting notes from them, and upload video files to share.",
   "author": {
     "name": "KMF Ventures",
     "email": "hello@vertov.app",
@@ -21,11 +21,7 @@
     "sop",
     "meeting-notes",
     "documentation",
-    "tutorials",
-    "step-by-step-guides",
-    "video-editing",
-    "captions",
-    "product-demos"
+    "tutorials"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://vertov.app/docs/mcp",
