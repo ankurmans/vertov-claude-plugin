@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "vertov",
   "displayName": "Vertov",
-  "version": "1.1.0",
-  "description": "Read screen recordings as transcripts and step-by-step briefs, search what was said in them, write bug reports, SOPs and meeting notes from them, and upload video files to share.",
+  "version": "1.2.0",
+  "description": "Read, search and edit screen recordings, turn them into bug reports, SOPs, meeting notes and step-by-step guides, translate captions, see who watched, and record tutorials of your web app.",
   "author": {
     "name": "KMF Ventures",
     "email": "hello@vertov.app",
@@ -22,7 +22,11 @@
     "sop",
     "meeting-notes",
     "documentation",
-    "tutorials"
+    "tutorials",
+    "step-by-step-guides",
+    "video-editing",
+    "captions",
+    "product-demos"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://vertov.app/docs/mcp",

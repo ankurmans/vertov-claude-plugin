@@ -1,23 +1,27 @@
 # Vertov for Claude
 
-Vertov is a screen recorder that gives every recording a share link, a transcript and a summary. This plugin connects Claude to your Vertov workspace and adds seven skills for working with your recordings.
+Vertov is a screen recorder that gives every recording a share link, a transcript and a summary. This plugin connects Claude to your Vertov workspace and adds 16 skills for working with your recordings.
 
 ## What it does
 
 - Reads a recording as a timestamped brief of what was shown and said, so you can say "fix the bug in this video" or "follow the steps in this recording".
 - Finds the recording where something was said, with the exact quote and the moment.
-- Writes bug reports, SOPs and meeting notes from a recording.
+- Writes bug reports, SOPs, meeting notes, handoffs, changelogs and step-by-step guides from a recording.
+- Reviews a recording and gives timestamped feedback.
+- Edits a video from a plain request, removes filler words and long pauses, and adds captions in another language. It shows you an edit before applying it.
+- Shows who watched a video, and can remind the teammates who haven't.
+- Records a narrated tutorial of your own web app, and records it again after the app changes.
 - Uploads a video file, or copies one from a public address, and gives you its share link.
 
 ## Signing in
 
-You need a Vertov account. There is a Free plan. The first time Claude uses Vertov, your browser opens Vertov, where you sign in, pick a workspace and choose Allow. To disconnect later, open Settings in Vertov, then Agents, then Connected apps.
+You need a Vertov account. There is a Free plan. Watch reports, reminders, caption translation and some edits need a paid plan or a trial. The first time Claude uses Vertov, your browser opens Vertov, where you sign in, pick a workspace and choose Allow. To disconnect later, open Settings in Vertov, then Agents, then Connected apps.
 
 Say "Help me get started with Vertov" to begin.
 
 ## What it runs and connects to
 
-The plugin is seven instruction files and the address of one remote server, `https://vertov.app/mcp`, run by KMF Ventures. It has no hooks and no scripts, and it installs nothing.
+The plugin is 16 instruction files and the address of one remote server, `https://vertov.app/mcp`, run by KMF Ventures. It has no hooks and no scripts, and it installs nothing.
 
 Claude sends that server what a request needs, such as a search, the video to read, a file you choose to upload or the text of a comment. The server returns titles, summaries, transcripts, documents and share links from the workspace you chose, and only for videos you could already open there.
 
