@@ -15,13 +15,13 @@ Vertov is a screen recorder that gives every recording a share link, a transcrip
 
 ## Signing in
 
-You need a Vertov account. There is a Free plan. Watch reports, reminders, caption translation and some edits need a paid plan or a trial. The first time Claude uses Vertov, your browser opens Vertov, where you sign in, pick a workspace and choose Allow. To disconnect later, open Settings in Vertov, then Agents, then Connected apps.
+You need a Vertov account. There is a Free plan. Watch reports, reminders, caption translation and some edits need a paid plan or a trial. The first time Claude uses Vertov, your browser opens Vertov, where you sign in, pick a workspace and choose Allow. To disconnect later, open the Agents section in Vertov, then Connected apps.
 
 Say "Help me get started with Vertov" to begin.
 
 ## What it runs and connects to
 
-The plugin is 16 instruction files and the address of one remote server, `https://vertov.app/mcp`, run by KMF Ventures. It has no hooks and no scripts, and it installs nothing.
+The plugin is 16 sets of written instructions and a connection to one remote server: Vertov's own, run by KMF Ventures. It runs no code on your computer.
 
 Claude sends that server what a request needs, such as a search, the video to read, a file you choose to upload or the text of a comment. The server returns titles, summaries, transcripts, documents and share links from the workspace you chose, and only for videos you could already open there.
 
@@ -36,8 +36,8 @@ No tool deletes videos or changes who can see an existing one.
 
 ## AI-written documents
 
-When you ask for a document from a recording, Claude can pass the request to Vertov, and Vertov has another AI model write it from the transcript. Vertov runs this step on its own servers and sends the transcript to its AI providers: Anthropic and OpenAI, or Mistral for paid workspaces on eu.vertov.app. Titles, summaries, chapters and guides are written the same way. What Vertov keeps, and for how long, is in the [privacy policy](https://vertov.app/privacy).
+When you ask for a document from a recording, Claude can pass the request to Vertov, and Vertov has another AI model write it from the transcript. Vertov runs this step on its own servers and sends the transcript to its AI providers: Anthropic and OpenAI, or Mistral for paid workspaces in Vertov's EU region. Titles, summaries, chapters and guides are written the same way. What Vertov keeps, and for how long, is in Vertov's privacy policy, which this listing links to.
 
 ## Help
 
-[Tool reference](https://vertov.app/docs/mcp) · [Support](https://vertov.app/support) · hello@vertov.app · [Terms](https://vertov.app/terms)
+The tool reference, support page and terms are linked from this listing and from the Vertov website.

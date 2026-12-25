@@ -1,11 +1,11 @@
 ---
 name: get-started
-description: "Set up Vertov and get a first result from a screen recording. Use right after the plugin is installed, or when the user asks how to start with Vertov, what Vertov can do here, or for help with their first recording. Not for a request that already names a recording and a result, such as a bug report or meeting notes."
+description: "Set up Vertov and get a first result from a screen recording. Use right after the plugin is added, or when the user asks how to start with Vertov, what Vertov can do here, or for help with their first recording. Not for a request that already names a recording and a result, such as a bug report or meeting notes."
 ---
 
 # Get started with Vertov
 
-Take the user from installed to something useful from one of their own recordings. Keep every message short. Do not give a tour of features.
+Take the user from a new connection to something useful from one of their own recordings. Keep every message short. Do not give a tour of features.
 
 ## If the user already has a task
 
@@ -13,7 +13,7 @@ If the conversation already holds a Vertov link or a clear request, skip the int
 
 ## If there is no task yet
 
-1. Call `list_videos` with no query. If Vertov is not connected, ask the user to connect it and send their message again, then stop. Never ask for a password or a sign-in code.
+1. Call `list_videos` with no query. If Vertov is not connected, ask the user to connect it and send their message again, then stop. Never ask for sign-in details or codes.
 2. If the workspace has videos, reply with one line that says Vertov is connected, list the three newest by title, and ask which one to open. Offer a default: the newest.
 3. If it has none, say they can record their screen in Vertov, or give you a video file or a public video address to turn into a share link. Then stop until they do.
 

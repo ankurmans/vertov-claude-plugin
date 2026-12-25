@@ -5,7 +5,7 @@ description: "Record a narrated tutorial or product demo video of the user's own
 
 # Record a tutorial of your app
 
-The app must be added and verified in Vertov under Settings, Agents, Your app, with a demo login. If a tool says it isn't, tell the user where to add it and stop.
+The app must be added and verified in Vertov, in the Agents section under Your app, with a demo login. If a tool says it isn't, tell the user where to add it and stop.
 
 ## Plan the steps
 

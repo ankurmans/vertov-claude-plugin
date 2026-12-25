@@ -15,9 +15,9 @@ description: "Edit a Vertov recording from a plain-language request: cut a secti
 ## Preview, then apply
 
 1. Read the video with `get_video` so cuts and speed changes land on the right words and times.
-2. Write the request as edit operations and call `preview_edit`. It changes nothing and returns the change in plain language with a token.
+2. Write the request as edit operations and call `preview_edit`. It changes nothing and returns the change in plain language, with a value that identifies this preview.
 3. Show the user that list and ask whether to apply it. If they want something different, preview again.
-4. Call `apply_edit` with the token only after they agree. If the video changed in between, preview again.
+4. Call `apply_edit` with that value only after they agree. If the video changed in between, preview again.
 5. Tell the user `undo_edit` puts back the version before the newest edit, and give the share link.
 
 Cuts and titles work on every plan. Zooms, speed changes, cursor effects and audio clean-up need a paid plan or a trial; if the tool says so, tell the user and offer the rest of the edit.
