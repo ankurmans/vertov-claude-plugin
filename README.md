@@ -10,7 +10,7 @@ Vertov is a screen recorder that gives every recording a share link, a transcrip
 - Reviews a recording and gives timestamped feedback.
 - Edits a video from a plain request, removes filler words and long pauses, and adds captions in another language. It shows you an edit before applying it.
 - Shows who watched a video, and can remind the teammates who haven't.
-- Records a narrated tutorial of your own web app, and records it again after the app changes.
+- Records a narrated tutorial of one web app that your workspace has proved it owns, and records it again after the app changes.
 - Uploads a video file, or copies one from a public address, and gives you its share link.
 
 ## Signing in
@@ -30,9 +30,21 @@ Claude sends that server what a request needs, such as a search, the video to re
 - **Publish:** uploading or copying a video creates a share page. Anyone with the link can watch it unless you or your workspace limit who can.
 - **Send:** a comment is posted as you, and everyone who can watch the video sees it. A reminder emails teammates who haven't watched a video.
 - **Edit and replace:** edits and clean-up change the video and can be undone. A new document or step-by-step guide replaces the earlier one of the same kind.
-- **Record:** workspace owners and admins can record tutorials of their own verified web app. Those steps click and submit forms there, signed in with a demo account.
+- **Record:** workspace owners and admins can record tutorials of their own verified web app. Those steps click and submit forms there, signed in with a demo account. The limits are below.
 
 No tool deletes videos or changes who can see an existing one.
+
+## What the tutorial recorder can and cannot do
+
+The recorder makes tutorial videos. It is not a general web browser for Claude.
+
+- **One app only:** a workspace adds one web app, and Vertov records it only after the workspace proves it owns that app's domain.
+- **No other sites:** Vertov's server refuses every page outside that app. A step that would leave it is blocked, and the recording stops.
+- **A short list of steps:** open a page of the app, click, type text, choose an option, scroll, press a basic key such as Enter, and wait. It cannot run code.
+- **A demo account:** it signs in with the demo account that a workspace owner or admin saved in Vertov. Claude never receives those sign-in details.
+- **Your approval:** Claude shows you the steps and the narration, and asks before it records.
+
+Copying a video from a public address only copies that one video file into your library. It does not sign in, click or type anywhere.
 
 ## AI-written documents
 

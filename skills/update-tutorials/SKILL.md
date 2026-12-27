@@ -16,4 +16,5 @@ Workspace owners and admins only.
 
 ## Rules
 
+- This works only on the app that the workspace added to Vertov and proved it owns.
 - If a tool returns an error, tell the user what it said in plain words and what they can do next.

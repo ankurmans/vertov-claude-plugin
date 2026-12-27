@@ -1,8 +1,8 @@
 {
   "name": "vertov",
   "displayName": "Vertov",
-  "version": "1.2.3",
-  "description": "Read screen recordings as transcripts and step-by-step briefs, search what was said in them, write bug reports, SOPs and meeting notes from them, and upload video files to share.",
+  "version": "1.2.4",
+  "description": "Read screen recordings as transcripts and step-by-step briefs, search what was said in them, write bug reports, SOPs and meeting notes from them, and upload video files to share. Also records tutorial videos of the one web app your workspace has proved it owns, and never opens any other website.",
   "author": {
     "name": "KMF Ventures",
     "email": "hello@vertov.app",
