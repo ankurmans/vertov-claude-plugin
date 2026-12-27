@@ -1,7 +1,7 @@
 {
   "name": "vertov",
   "displayName": "Vertov",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Read screen recordings as transcripts and step-by-step briefs, search what was said in them, write bug reports, SOPs and meeting notes from them, and upload video files to share.",
   "author": {
     "name": "KMF Ventures",

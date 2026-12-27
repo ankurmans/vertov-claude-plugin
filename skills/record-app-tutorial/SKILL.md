@@ -5,12 +5,12 @@ description: "Record a narrated tutorial or product demo video of the user's own
 
 # Record a tutorial of your app
 
-The app must be added and verified in Vertov, in the Agents section under Your app, with a demo login. If a tool says it isn't, tell the user where to add it and stop.
+The app must be added and verified in Vertov, in the Agents section under Your app, with a demo account. If a tool says it isn't, tell the user where to add it and stop.
 
 ## Plan the steps
 
 1. Ask what the tutorial should show and who it is for, if the user hasn't said.
-2. Call `inspect_app_page` for each page the tutorial visits, starting at `/`. Take button, link and field names from the accessibility tree it returns. Never invent a target.
+2. Call `inspect_app_page` for each page the tutorial visits, starting at the first page of the app. Take button, link and field names from the accessibility tree it returns. Never invent a target.
 3. Write the steps: a goal, one or two sentences of narration, the actions and what must be on screen after. Keep it under about two minutes.
 4. Show the user the steps and narration. Recording clicks and submits forms in their app, which can change data there, so it runs only on the demo account. Get their yes before recording.
 

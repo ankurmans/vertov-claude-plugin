@@ -40,4 +40,4 @@ When you ask for a document from a recording, Claude can pass the request to Ver
 
 ## Help
 
-The tool reference, support page and terms are linked from this listing and from the Vertov website.
+The tool reference and the support page are linked from this listing and from the Vertov website.
