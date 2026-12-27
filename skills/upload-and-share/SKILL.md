@@ -7,7 +7,7 @@ description: "Upload a video file to Vertov, or copy one from a public address, 
 
 ## Add the video
 
-- **A file in the chat, up to about 15 MB:** call `upload_video` with the file, its type, its length if known and a short title.
+- **A file in the chat, up to about 15 MB:** call `upload_video` with the file, its format, its length if known and a short title.
 - **A public address of an MP4 or WebM file:** use the Vertov tool that copies a video from a public address, with that address and a title. It returns the share link at once; the copy, transcript and summary finish in the background.
 - **A larger file:** ask the user to upload it in Vertov, then carry on from its share link.
 - **Anything else:** ask for a file or a public address.

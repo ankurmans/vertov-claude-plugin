@@ -1,6 +1,6 @@
 ---
 name: record-app-tutorial
-description: "Record a narrated tutorial or product demo video of the one web app that the user's workspace added to Vertov and proved it owns, using the app's demo account. Use when the user asks for a product demo, a tutorial video, an onboarding video or a how-to video of their app. Works on that app only, never on another website. For workspace owners and admins."
+description: "Record a narrated tutorial or product demo video of the one web app that the user's workspace added to Vertov and proved it owns, using the app's demo account. Use when the user asks for a product demo, a tutorial video, an onboarding video or a how-to video of their app. Works on that app only. For workspace owners and admins."
 ---
 
 # Record a tutorial of your app
@@ -24,6 +24,6 @@ The video is saved with workspace-only access. Sharing it more widely is the use
 
 ## Rules
 
-- Use these tools only to make a tutorial video of the verified app. Vertov refuses every page outside it, so if the user asks for another website, say that this can't be done.
+- Use these tools only to make a tutorial video of the verified app. Vertov refuses every page outside it, so if the user asks for anything else, say that this can't be done.
 - Run only steps the user approved, on the demo account.
 - If a tool returns an error, tell the user what it said in plain words and what they can do next.

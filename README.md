@@ -36,15 +36,15 @@ No tool deletes videos or changes who can see an existing one.
 
 ## What the tutorial recorder can and cannot do
 
-The recorder makes tutorial videos. It is not a general web browser for Claude.
+The recorder only makes tutorial videos.
 
-- **One app only:** a workspace adds one web app, and Vertov records it only after the workspace proves it owns that app's domain.
-- **No other sites:** Vertov's server refuses every page outside that app. A step that would leave it is blocked, and the recording stops.
-- **A short list of steps:** open a page of the app, click, type text, choose an option, scroll, press a basic key such as Enter, and wait. It cannot run code.
+- **One app only:** a workspace adds one web app, and Vertov records it only after the workspace proves it owns that app.
+- **Nothing outside it:** Vertov refuses every page that isn't part of that app. If a step would leave the app, the recording stops.
+- **A short list of steps:** open a page of the app, click, fill in a field, choose from a list, scroll, use the keyboard to move around or submit, and wait. There are no other steps.
 - **A demo account:** it signs in with the demo account that a workspace owner or admin saved in Vertov. Claude never receives those sign-in details.
 - **Your approval:** Claude shows you the steps and the narration, and asks before it records.
 
-Copying a video from a public address only copies that one video file into your library. It does not sign in, click or type anywhere.
+Copying a video from a public address only copies that one video file into your library. It does not sign in, click or fill in anything.
 
 ## AI-written documents
 
